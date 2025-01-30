@@ -1,5 +1,5 @@
-from trip_service.src.trip import Trip
-from trip_service.src.user import User
+from trip_service.solution.src.trip import Trip
+from trip_service.solution.src.user import User
 
 
 class UserBuilder:

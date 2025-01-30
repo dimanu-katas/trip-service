@@ -1,5 +1,5 @@
-from trip_service.src.exceptions import DependendClassCallDuringUnitTestException
-from trip_service.src.user import User
+from trip_service.solution.src.exceptions import DependendClassCallDuringUnitTestException
+from trip_service.solution.src.user import User
 
 
 class UserSession:

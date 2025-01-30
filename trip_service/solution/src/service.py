@@ -1,7 +1,6 @@
-from trip_service.src.exceptions import UserNotLoggedInException
-from trip_service.src.trip import Trip, TripRepository
-from trip_service.src.user import User
-from trip_service.src.user_session import UserSession
+from trip_service.solution.src.exceptions import UserNotLoggedInException
+from trip_service.solution.src.trip import Trip, TripRepository
+from trip_service.solution.src.user import User
 
 
 class TripService:
