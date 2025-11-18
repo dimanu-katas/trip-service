@@ -1,11 +1,11 @@
 from expects import expect, raise_error, be_empty, equal
 
-from trip_service.solution.src.exceptions import UserNotLoggedInException
-from trip_service.solution.src.service import TripService
-from trip_service.solution.src.trip import Trip
-from trip_service.solution.src.user import User
-from trip_service.solution.src.user_builder import UserBuilder
-from trip_service.solution.tests.in_memory_trip_repository import InMemoryTripRepository
+from python.solution.src.exceptions import UserNotLoggedInException
+from python.solution.src.service import TripService
+from python.solution.src.trip import Trip
+from python.solution.src.user import User
+from python.solution.src.user_builder import UserBuilder
+from python.solution.tests.in_memory_trip_repository import InMemoryTripRepository
 
 
 class TestTripService:

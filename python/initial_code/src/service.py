@@ -1,7 +1,7 @@
-from trip_service.initial_code.src.exceptions import UserNotLoggedInException
-from trip_service.initial_code.src.trip import Trip, TripRepository
-from trip_service.initial_code.src.user import User
-from trip_service.initial_code.src.user_session import UserSession
+from python.initial_code.src.exceptions import UserNotLoggedInException
+from python.initial_code.src.trip import Trip, TripRepository
+from python.initial_code.src.user import User
+from python.initial_code.src.user_session import UserSession
 
 
 class TripService:

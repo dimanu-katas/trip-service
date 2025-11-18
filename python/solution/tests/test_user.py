@@ -1,6 +1,6 @@
 from expects import expect, be_false, be_true
 
-from trip_service.solution.src.user import User
+from python.solution.src.user import User
 
 
 class TestUser:

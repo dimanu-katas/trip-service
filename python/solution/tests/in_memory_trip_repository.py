@@ -1,5 +1,5 @@
-from trip_service.solution.src.trip import TripRepository, Trip
-from trip_service.solution.src.user import User
+from python.solution.src.trip import TripRepository, Trip
+from python.solution.src.user import User
 
 
 class InMemoryTripRepository(TripRepository):

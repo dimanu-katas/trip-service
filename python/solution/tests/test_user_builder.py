@@ -1,8 +1,8 @@
 from expects import be_empty, expect, equal
 
-from trip_service.solution.src.trip import Trip
-from trip_service.solution.src.user import User
-from trip_service.solution.src.user_builder import UserBuilder
+from python.solution.src.trip import Trip
+from python.solution.src.user import User
+from python.solution.src.user_builder import UserBuilder
 
 
 class TestUserBuilder:
